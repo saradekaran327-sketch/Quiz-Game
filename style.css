@@ -1,0 +1,380 @@
+/*=========================================
+    GOOGLE FONT
+==========================================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#050816;
+    color:#fff;
+    min-height:100vh;
+    overflow-x:hidden;
+
+}
+
+/*=========================================
+    Animated Background
+==========================================*/
+
+.background{
+
+    position:fixed;
+    inset:0;
+    z-index:-2;
+
+    background:
+    radial-gradient(circle at top left,#00e5ff30,transparent 30%),
+    radial-gradient(circle at bottom right,#8b5cf630,transparent 30%),
+    linear-gradient(135deg,#050816,#0f172a,#111827);
+
+}
+
+.background::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:600px;
+    height:600px;
+
+    background:#00e5ff20;
+
+    filter:blur(150px);
+
+    border-radius:50%;
+
+    top:-150px;
+    left:-150px;
+
+    animation:move 12s infinite alternate;
+
+}
+
+@keyframes move{
+
+0%{
+
+transform:translate(0,0);
+
+}
+
+100%{
+
+transform:translate(250px,180px);
+
+}
+
+}
+
+/*=========================================
+HEADER
+==========================================*/
+
+header{
+
+padding:40px 10%;
+text-align:center;
+
+}
+
+header h1{
+
+font-size:48px;
+
+color:#00e5ff;
+
+}
+
+header p{
+
+margin-top:10px;
+
+color:#bcbcbc;
+
+}
+
+/*=========================================
+LAYOUT
+==========================================*/
+
+.container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:40px;
+
+padding:40px 8%;
+
+}
+
+/*=========================================
+GLASS CARD
+==========================================*/
+
+.code-section,
+.quiz-section{
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.1);
+
+border-radius:20px;
+
+padding:25px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
+
+/*=========================================
+TITLE
+==========================================*/
+
+.code-section h2,
+.quiz-section h2{
+
+margin-bottom:20px;
+
+color:#00e5ff;
+
+}
+
+/*=========================================
+CODE PANEL
+==========================================*/
+
+pre{
+
+height:650px;
+
+overflow:auto;
+
+border-radius:15px;
+
+font-size:15px;
+
+}
+
+/*=========================================
+QUIZ
+==========================================*/
+
+.quiz-box{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+#question{
+
+font-size:28px;
+
+line-height:1.4;
+
+min-height:90px;
+
+}
+
+#answers{
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+/*=========================================
+ANSWER BUTTON
+==========================================*/
+
+.answer-btn{
+
+padding:15px;
+
+background:#161b2d;
+
+border:2px solid transparent;
+
+color:white;
+
+font-size:17px;
+
+border-radius:12px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.answer-btn:hover{
+
+transform:translateY(-3px);
+
+border-color:#00e5ff;
+
+box-shadow:0 0 20px rgba(0,229,255,.3);
+
+}
+
+/*=========================================
+NEXT BUTTON
+==========================================*/
+
+#nextBtn{
+
+padding:15px;
+
+border:none;
+
+background:#00e5ff;
+
+font-size:18px;
+
+font-weight:600;
+
+border-radius:30px;
+
+cursor:pointer;
+
+transition:.3s;
+
+color:#000;
+
+}
+
+#nextBtn:hover{
+
+transform:scale(1.03);
+
+box-shadow:0 0 25px #00e5ff;
+
+}
+
+/*=========================================
+PROGRESS BAR
+==========================================*/
+
+.progress{
+
+height:12px;
+
+background:#222;
+
+border-radius:50px;
+
+overflow:hidden;
+
+}
+
+#progressBar{
+
+width:0;
+
+height:100%;
+
+background:linear-gradient(90deg,#00e5ff,#8b5cf6);
+
+transition:.5s;
+
+}
+
+/*=========================================
+SCORE
+==========================================*/
+
+.score{
+
+font-size:22px;
+
+font-weight:600;
+
+color:#00e5ff;
+
+}
+
+/*=========================================
+FOOTER
+==========================================*/
+
+footer{
+
+padding:40px;
+
+text-align:center;
+
+color:#888;
+
+}
+
+/*=========================================
+SCROLLBAR
+==========================================*/
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#00e5ff;
+
+border-radius:50px;
+
+}
+
+/*=========================================
+MOBILE
+==========================================*/
+
+@media(max-width:1000px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+pre{
+
+height:400px;
+
+}
+
+header h1{
+
+font-size:35px;
+
+}
+
+#question{
+
+font-size:22px;
+
+}
+
+}

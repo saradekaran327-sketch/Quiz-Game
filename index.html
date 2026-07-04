@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simple Quiz Game | Karan A Sarade</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- Prism.js Syntax Highlighting -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<header>
+
+    <h1>Simple Quiz Game</h1>
+
+    <p>Original Project in C Programming • Interactive Web Version</p>
+
+</header>
+
+<section class="container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="code-section">
+
+        <h2>
+            <i class='bx bx-code-alt'></i>
+            Original C Source Code
+        </h2>
+
+<pre><code class="language-c">
+#include &lt;stdio.h&gt;
+
+int main()
+{
+    int score = 0;
+    int answer;
+
+    printf("===== SIMPLE QUIZ GAME =====");
+
+    // Question 1
+
+    printf("Who is the father of C Language?");
+
+    scanf("%d",&answer);
+
+    if(answer==2)
+        score++;
+
+    // Question 2
+
+    printf("Which symbol ends a statement?");
+
+    scanf("%d",&answer);
+
+    if(answer==3)
+        score++;
+
+    // Question 3
+
+    printf("Correct format specifier for integer?");
+
+    scanf("%d",&answer);
+
+    if(answer==2)
+        score++;
+
+    printf("Final Score = %d",score);
+
+    return 0;
+}
+</code></pre>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="quiz-section">
+
+        <div class="quiz-box">
+
+            <h2 id="question">
+                Click Start to Begin
+            </h2>
+
+            <div id="answers">
+
+            </div>
+
+            <button id="nextBtn">
+                Start Quiz
+            </button>
+
+            <div class="progress">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+           
+            <div class="score">
+                ⭐ Score: <span id="score">0</span> /
+                <span id="totalQuestions">5</span>
+            </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+Made with ❤️ by Karan A Sarade
+
+</footer>
+
+<!-- Prism -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-c.min.js"></script>
+
+<script src="questions.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
