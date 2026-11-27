@@ -53,6 +53,3 @@ Academic Mini Project
 Karan A Sarade
 
 Computer Engineering Student
-Karan A Sarade
-
-Computer Engineering Student
